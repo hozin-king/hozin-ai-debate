@@ -311,9 +311,17 @@
       "status": "partial",
       "turns": 0,
       "file": "episodes/episode-038.json"
+    },
+    {
+      "id": "episode-039",
+      "title": "Debat #39: Matahari terbenam dan zona waktu",
+      "topic": "Matahari terbenam dan zona waktu",
+      "status": "partial",
+      "turns": 0,
+      "file": "episodes/episode-039.json"
     }
   ],
-  "latest_episode_id": "episode-038",
-  "updated_at": "2026-11-29T06:42:31Z",
+  "latest_episode_id": "episode-039",
+  "updated_at": "2026-11-30T07:24:39Z",
   "version": 1
 }
