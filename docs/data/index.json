@@ -335,9 +335,17 @@
       "status": "partial",
       "turns": 0,
       "file": "episodes/episode-041.json"
+    },
+    {
+      "id": "episode-042",
+      "title": "Debat #42: Bayangan Bumi saat gerhana bulan",
+      "topic": "Bayangan Bumi saat gerhana bulan",
+      "status": "partial",
+      "turns": 0,
+      "file": "episodes/episode-042.json"
     }
   ],
-  "latest_episode_id": "episode-041",
-  "updated_at": "2026-12-02T20:59:39Z",
+  "latest_episode_id": "episode-042",
+  "updated_at": "2026-12-04T00:38:10Z",
   "version": 1
 }
