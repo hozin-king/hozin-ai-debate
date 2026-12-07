@@ -359,9 +359,17 @@
       "status": "partial",
       "turns": 0,
       "file": "episodes/episode-044.json"
+    },
+    {
+      "id": "episode-045",
+      "title": "Debat #45: Satelit, GPS, dan stasiun luar angkasa",
+      "topic": "Satelit, GPS, dan stasiun luar angkasa",
+      "status": "partial",
+      "turns": 0,
+      "file": "episodes/episode-045.json"
     }
   ],
-  "latest_episode_id": "episode-044",
-  "updated_at": "2026-12-06T06:49:49Z",
+  "latest_episode_id": "episode-045",
+  "updated_at": "2026-12-07T07:20:29Z",
   "version": 1
 }
