@@ -383,9 +383,17 @@
       "status": "partial",
       "turns": 0,
       "file": "episodes/episode-047.json"
+    },
+    {
+      "id": "episode-048",
+      "title": "Debat #48: Bintang yang terlihat berbeda di belahan bumi utara dan selatan",
+      "topic": "Bintang yang terlihat berbeda di belahan bumi utara dan selatan",
+      "status": "partial",
+      "turns": 0,
+      "file": "episodes/episode-048.json"
     }
   ],
-  "latest_episode_id": "episode-047",
-  "updated_at": "2026-12-09T10:40:01Z",
+  "latest_episode_id": "episode-048",
+  "updated_at": "2026-12-10T13:55:50Z",
   "version": 1
 }
