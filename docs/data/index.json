@@ -407,9 +407,17 @@
       "status": "partial",
       "turns": 0,
       "file": "episodes/episode-050.json"
+    },
+    {
+      "id": "episode-051",
+      "title": "Debat #51: Kapal yang menghilang di horizon dan lengkung laut",
+      "topic": "Kapal yang menghilang di horizon dan lengkung laut",
+      "status": "partial",
+      "turns": 0,
+      "file": "episodes/episode-051.json"
     }
   ],
-  "latest_episode_id": "episode-050",
-  "updated_at": "2026-12-12T14:19:37Z",
+  "latest_episode_id": "episode-051",
+  "updated_at": "2026-12-13T12:44:04Z",
   "version": 1
 }
