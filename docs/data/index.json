@@ -415,9 +415,17 @@
       "status": "partial",
       "turns": 0,
       "file": "episodes/episode-051.json"
+    },
+    {
+      "id": "episode-052",
+      "title": "Debat #52: Penerbangan dan rute lintas kutub",
+      "topic": "Penerbangan dan rute lintas kutub",
+      "status": "partial",
+      "turns": 0,
+      "file": "episodes/episode-052.json"
     }
   ],
-  "latest_episode_id": "episode-051",
-  "updated_at": "2026-12-13T12:44:04Z",
+  "latest_episode_id": "episode-052",
+  "updated_at": "2026-12-14T13:23:57Z",
   "version": 1
 }
