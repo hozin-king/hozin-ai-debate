@@ -455,9 +455,17 @@
       "status": "partial",
       "turns": 0,
       "file": "episodes/episode-056.json"
+    },
+    {
+      "id": "episode-057",
+      "title": "Debat #57: Foto Bumi dari luar angkasa dan bentuk planet yang terlihat",
+      "topic": "Foto Bumi dari luar angkasa dan bentuk planet yang terlihat",
+      "status": "partial",
+      "turns": 0,
+      "file": "episodes/episode-057.json"
     }
   ],
-  "latest_episode_id": "episode-056",
-  "updated_at": "2026-12-18T04:46:58Z",
+  "latest_episode_id": "episode-057",
+  "updated_at": "2026-12-19T04:38:43Z",
   "version": 1
 }
