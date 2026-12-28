@@ -527,9 +527,17 @@
       "status": "partial",
       "turns": 0,
       "file": "episodes/episode-065.json"
+    },
+    {
+      "id": "episode-066",
+      "title": "Debat #66: Bayangan Bumi saat gerhana bulan",
+      "topic": "Bayangan Bumi saat gerhana bulan",
+      "status": "partial",
+      "turns": 0,
+      "file": "episodes/episode-066.json"
     }
   ],
-  "latest_episode_id": "episode-065",
-  "updated_at": "2026-12-27T05:05:42Z",
+  "latest_episode_id": "episode-066",
+  "updated_at": "2026-12-28T05:39:40Z",
   "version": 1
 }
