@@ -559,9 +559,17 @@
       "status": "partial",
       "turns": 0,
       "file": "episodes/episode-069.json"
+    },
+    {
+      "id": "episode-070",
+      "title": "Debat #70: Air laut yang selalu datar dan permukaan air",
+      "topic": "Air laut yang selalu datar dan permukaan air",
+      "status": "partial",
+      "turns": 0,
+      "file": "episodes/episode-070.json"
     }
   ],
-  "latest_episode_id": "episode-069",
-  "updated_at": "2026-12-31T05:45:30Z",
+  "latest_episode_id": "episode-070",
+  "updated_at": "2027-01-01T06:05:33Z",
   "version": 1
 }
