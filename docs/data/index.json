@@ -567,9 +567,17 @@
       "status": "partial",
       "turns": 0,
       "file": "episodes/episode-070.json"
+    },
+    {
+      "id": "episode-071",
+      "title": "Debat #71: Matahari terbenam dan zona waktu",
+      "topic": "Matahari terbenam dan zona waktu",
+      "status": "partial",
+      "turns": 0,
+      "file": "episodes/episode-071.json"
     }
   ],
-  "latest_episode_id": "episode-070",
-  "updated_at": "2027-01-01T06:05:33Z",
+  "latest_episode_id": "episode-071",
+  "updated_at": "2027-01-02T05:35:35Z",
   "version": 1
 }
